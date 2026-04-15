@@ -35,3 +35,20 @@ class Book:
 
     def __contains__(self, word):
         pass # TO COMPLETE
+
+
+# you can use the example below to test your implementation
+
+book = Book(
+    title="The Lost City",
+    pages=245,
+    text=
+    """
+    The city had been hidden for centuries beneath the desert sands.
+    Few believed it existed, and even fewer had dared to search for it.
+    One evening, as the sun dipped below the horizon, a young explorer
+    stumbled upon a carved stone doorway half-buried in dust.
+    Strange symbols covered its surface, glowing faintly in the dark.
+    He whispered the word "abracadabra" and the door slowly opened.
+    """
+)
